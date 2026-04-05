@@ -1,5 +1,5 @@
 import { system, world } from "@minecraft/server";
-import { DatabaseEntry, DatabaseStructure } from "../interfaces/database.js";
+import { DatabaseEntry, DatabaseStructure } from './DatabaseManager.d.js';
 
 let properties: DatabaseStructure = {};
 

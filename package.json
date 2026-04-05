@@ -1,0 +1,13 @@
+{
+  "name": "databasemanager",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "keywords": [],
+  "author": "b9nczz",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@minecraft/server": "^2.7.0-beta.1.26.12-stable"
+  }
+}
